@@ -111,10 +111,10 @@ I am a Full-Stack Software Engineer with a strong backend focus, experienced in 
 ### 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rath23&theme=tokyonight" alt="Muneer's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muneer-ahmad09&theme=tokyonight" alt="Muneer's GitHub Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rath23&theme=tokyonight&hide_border=true&background=0D1117" alt="Muneer's GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muneer-ahmad09&theme=tokyonight&hide_border=true&background=0D1117" alt="Muneer's GitHub Streak" />
 </p>
 
 ---
