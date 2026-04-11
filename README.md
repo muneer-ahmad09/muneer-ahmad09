@@ -1,123 +1,199 @@
-<h1 align="center">Hi there, I'm Muneer Ahmad <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
+<div align="center">
 
-<h3 align="center">Full-Stack Software Engineer | Architecting Production-Grade Systems</h3>
+```
+███╗   ███╗██╗   ██╗███╗   ██╗███████╗███████╗██████╗
+████╗ ████║██║   ██║████╗  ██║██╔════╝██╔════╝██╔══██╗
+██╔████╔██║██║   ██║██╔██╗ ██║█████╗  █████╗  ██████╔╝
+██║╚██╔╝██║██║   ██║██║╚██╗██║██╔══╝  ██╔══╝  ██╔══██╗
+██║ ╚═╝ ██║╚██████╔╝██║ ╚████║███████╗███████╗██║  ██║
+╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚══════╝╚═╝  ╚═╝
+```
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sayyadmuneerahmad/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sayyadmuneerahmad786@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://portfolio-muneer.vercel.app/" target="_blank">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Website-212121?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</p>
+### Full-Stack Engineer · Backend Specialist · System Architect
+
+*Building reliable systems that scale — from microservices to mobile.*
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayyadmuneerahmad/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-muneer.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sayyadmuneerahmad786@gmail.com)
+[![Play Store](https://img.shields.io/badge/Play_Store-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store)
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=muneer-ahmad09&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+## `> whoami`
 
-I am a Full-Stack Software Engineer with a strong backend focus, experienced in building scalable, API-centric systems. From writing secure Spring Boot microservices to crafting responsive React Native mobile apps, I prioritize system reliability, clean architecture, and seamless CI/CD deployments. 
+```java
+public class Muneer {
 
-- 🔭 **Currently:** Building production features in Flutter as a Software Engineer Intern at RBR INFOTECH.
-- 🎓 **Education:** Bachelor of Computer Applications (BCA) from Amity University.
-- 💡 **Focus:** Java, Spring Boot, React/React Native, PostgreSQL, and Cloud Deployments (GCP/AWS).
-- ⚡ **Beyond the Code:** I have a deep appreciation for Urdu poetry, which inspired me to build a dedicated social platform for everyone to share shers and ghazals. I also manage the digital presence for a bone and horn handicraft business, Dreamy Designs.
+    String[] roles    = { "Full-Stack Engineer", "Backend Architect", "OSS Contributor" };
+    String   location = "India 🇮🇳";
+    String   degree   = "BCA · Amity University";
+
+    String[] currentlyBuilding = {
+        "Flutter features @ RBR INFOTECH (Production)",
+        "Sheristan — Poetry social platform on Google Play"
+    };
+
+    String[] coreStack = { "Java", "Spring Boot", "React Native", "PostgreSQL", "GCP", "AWS" };
+
+    String   funFact   = "I built a social network for Urdu poetry — because code and shers share the same soul.";
+}
+```
 
 ---
 
-### 🛠️ Technical Arsenal
+## `> tech --stack`
 
-<table align="center">
+<div align="center">
+
+**Backend & Data**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+**Cloud, DevOps & Observability**
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Honeycomb](https://img.shields.io/badge/Honeycomb-F5A800?style=flat-square&logo=honeycomb&logoColor=black)
+
+</div>
+
+---
+
+## `> ls -la ./projects`
+
+<table>
   <tr>
-    <td align="center" width="33%">
-      <h3>Backend & DB</h3>
-      <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb&perline=5" />
+    <td width="50%" valign="top">
+      <h3>🧠 MindMate</h3>
+      <p><b>AI-Powered Mental Wellness Ecosystem</b></p>
+      <p>Production-grade React Native + Spring Boot platform with real-time support groups, mood analytics, and Gemini AI-powered task generation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" />
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square" />
+        <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=google&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/rath23/mindmate">Backend →</a> &nbsp;|&nbsp;
+        <a href="https://github.com/rath23/mindmate-app">Frontend →</a>
+      </p>
     </td>
-    <td align="center" width="33%">
-      <h3>Frontend & Mobile</h3>
-      <img src="https://skillicons.dev/icons?i=react,js,tailwind,vite,html,css&perline=5" />
+    <td width="50%" valign="top">
+      <h3>🖋️ Sheristan</h3>
+      <p><b>Social Platform for Poetry · Live on Play Store</b></p>
+      <p>End-to-end owned social network for Urdu poetry. Dockerized CI/CD to GCP, OAuth2/JWT auth, MongoDB, and full observability via Honeycomb OTel.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2CA5E0?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Status-Live_on_Play_Store-brightgreen?style=flat-square" />
+        &nbsp;<i>(NDA codebase)</i>
+      </p>
     </td>
-    <td align="center" width="33%">
-      <h3>DevOps & Cloud</h3>
-      <img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,postman&perline=5" />
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ Cruddur — AWS Cloud-Native App</h3>
+      <p><b>Full-Stack Social Platform on AWS</b></p>
+      <p>End-to-end AWS deployment: ECS Fargate, RDS PostgreSQL, DynamoDB for messaging, Cognito auth, and complete observability with X-Ray + CloudWatch + Honeycomb.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+        <img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white" />
+      </p>
+      <p><a href="https://github.com/rath23/aws-bootcamp-cruddur-2023">View Repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔒 Secure File Sharing System</h3>
+      <p><b>Temporary, Verified File Distribution</b></p>
+      <p>Spring Boot app with email-verified access, unique shareable link generation, Spring Security auth, and automated 24h file purge via scheduled jobs.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring&logoColor=white" />
+        <img src="https://img.shields.io/badge/Java_Mail-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      </p>
+      <p><a href="https://github.com/rath23/File-Sharing_App">View Repository →</a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🚀 Highlighted Engineering Projects
+## `> cat experience.log`
 
-<details>
-  <summary><b>🧠 MindMate — AI-Powered Mental Wellness App</b> <i>(Click to expand)</i></summary>
-  <br>
-  Built a production-grade wellness ecosystem combining React Native and Spring Boot.
-  <ul>
-    <li><b>Key Features:</b> Real-time WebSocket support groups, mood analytics, journaling, and push notifications.</li>
-    <li><b>AI & Gamification:</b> Integrated Gemini AI for dynamic task generation and built a custom XP/badge system to drive user engagement.</li>
-    <li><b>Security:</b> Implemented robust JWT-based authentication and secure PostgreSQL data management.</li>
-  </ul>
-  <a href="https://github.com/rath23/mindmate">Backend Repo</a> | <a href="https://github.com/rath23/mindmate-app">Frontend Repo</a>
-</details>
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│  💼  Software Engineer Intern · RBR INFOTECH PVT LTD                │
+│  📅  Jan 2025 – Present                                              │
+│  ➤   Building production Flutter features                           │
+│  ➤   Optimizing state management architecture                       │
+│  ➤   Collaborating on API design & data modeling with backend team  │
+└─────────────────────────────────────────────────────────────────────┘
 
-<details>
-  <summary><b>🖋️ Sheristan — Social Platform for Poetry</b> <i>(Click to expand)</i></summary>
-  <br>
-  Acted as the end-to-end owner to build a social network tailored for poetry enthusiasts from all backgrounds to share shers and nazms.
-  <ul>
-    <li><b>Architecture:</b> Developed secure Spring Boot APIs, integrated MongoDB, and managed OAuth2/JWT authentication.</li>
-    <li><b>DevOps:</b> Set up Dockerized CI/CD pipelines deploying to Google Cloud, utilizing Honeycomb for deep observability and tracing.</li>
-    <li><b>Status:</b> Production application available on the Google Play Store. <i>(Codebase under NDA)</i>.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>☁️ AWS Cloud-Native Social App (Cruddur)</b> <i>(Click to expand)</i></summary>
-  <br>
-  Deployed a full-stack social media platform entirely on AWS infrastructure during a rigorous 2023 bootcamp.
-  <ul>
-    <li><b>Infrastructure:</b> Flask backend running on ECS Fargate containers, managed via CloudFormation templates.</li>
-    <li><b>Data & Auth:</b> Utilized RDS (PostgreSQL) for relational data, DynamoDB for messaging, and Cognito for JWT authentication.</li>
-    <li><b>Observability:</b> Integrated AWS X-Ray, CloudWatch, and Honeycomb (OTel) for complete system monitoring.</li>
-  </ul>
-  <a href="https://github.com/rath23/aws-bootcamp-cruddur-2023">View Repository</a>
-</details>
-
-<details>
-  <summary><b>🔒 Secure File Sharing System</b> <i>(Click to expand)</i></summary>
-  <br>
-  A Spring Boot application designed for secure, temporary file distribution.
-  <ul>
-    <li><b>Features:</b> Email verification via Java Mail, unique shareable link generation, and Spring Security authentication.</li>
-    <li><b>Automation:</b> Implemented scheduled jobs to automatically purge files 24 hours after upload.</li>
-  </ul>
-  <a href="https://github.com/rath23/File-Sharing_App">View Repository</a>
-</details>
+┌─────────────────────────────────────────────────────────────────────┐
+│  💼  Software Engineer (Data & Backend) · Contechub                 │
+│  📅  Apr 2024 – Dec 2024                                             │
+│  ➤   Engineered automated data pipelines & interactive dashboards   │
+│  ➤   75% reduction in data retrieval times                          │
+│  ➤   20% improvement in overall processing efficiency               │
+└─────────────────────────────────────────────────────────────────────┘
+```
 
 ---
 
-### 💼 Professional Journey
+## `> git log --stat`
 
-**Software Engineer Intern** @ *RBR INFOTECH PVT LTD* `(Jan 2025 - Present)`
-> Developing production features in Flutter, optimizing state management, and collaborating directly with the backend team on API design and data modeling to ensure seamless integration.
+<div align="center">
 
-**Software Engineer (Data & Backend Automation)** @ *Contechub* `(Apr 2024 - Dec 2024)`
-> Engineered automated data pipelines and interactive dashboards. Successfully restructured queries and reporting layers, resulting in a **75% reduction** in data retrieval times and a **20% improvement** in processing efficiency.
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muneer-ahmad09&theme=tokyonight" width="100%" alt="GitHub Summary" />
 
----
+<br>
 
-### 📈 GitHub Analytics
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=muneer-ahmad09&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6E96&currStreakLabel=58A6FF" width="49%" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=muneer-ahmad09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=FF6E96" width="49%" alt="GitHub Stats" />
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muneer-ahmad09&theme=tokyonight" alt="Muneer's GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muneer-ahmad09&theme=tokyonight&hide_border=true&background=0D1117" alt="Muneer's GitHub Streak" />
-</p>
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneer-ahmad09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" width="40%" alt="Top Languages" />
+
+</div>
 
 ---
-<p align="center">
-  <i>"Building reliable systems that make a real impact."</i>
-</p>
+
+<div align="center">
+
+**Open to Backend, Full-Stack & Mobile Engineering roles.**
+
+*"Where clean architecture meets real-world impact."*
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayyadmuneerahmad/)
+
+</div>
