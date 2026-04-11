@@ -13,8 +13,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayyadmuneerahmad/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-muneer.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sayyadmuneerahmad786@gmail.com)
-[![Play Store](https://img.shields.io/badge/Play_Store-414141?style=for-the-badge&logo=google-play&logoColor=white)]([https://play.google.com/store/search?q=sheristan&c=apps])
-
+[![Play Store](https://img.shields.io/badge/Play_Store-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/search?q=sheristan&c=apps)
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=muneer-ahmad09&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
