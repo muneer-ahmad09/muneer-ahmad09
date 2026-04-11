@@ -179,7 +179,7 @@ public class MuneerAhmad {
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneer-ahmad09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" width="40%" alt="Top Languages" />
+[<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneer-ahmad09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" width="40%" alt="Top Languages" />](https://github-readme-stats.vercel.app/api/top-langs/?username=muneer-ahmad09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF)
 
 </div>
 
