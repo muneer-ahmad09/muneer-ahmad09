@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Muneer+Ahmad+%F0%9F%91%8B;Full-Stack+Software+Engineer;Backend+Architect+%7C+System+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Muneer+Ahmad+%F0%9F%91%8B;Full-Stack+Software+Engineer;Backend+Architect+%7C+System+Builder" alt="Typing SVG" />
 </h1>
 
 <h3>Full-Stack Engineer &nbsp;·&nbsp; Backend Specialist &nbsp;·&nbsp; System Architect</h3>
