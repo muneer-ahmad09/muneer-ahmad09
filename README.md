@@ -175,12 +175,11 @@ public class MuneerAhmad {
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muneer-ahmad09&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6E96&currStreakLabel=58A6FF" width="49%" alt="GitHub Streak" />
-<img src="https://github-readme-stats.vercel.app/api?username=muneer-ahmad09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=FF6E96" width="49%" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=muneer-ahmad09&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6E96&currStreakLabel=58A6FF" width="60%" alt="GitHub Streak" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=muneer-ahmad09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=FF6E96&cache_seconds=86400" width="49%" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneer-ahmad09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" width="40%" alt="Top Languages" />
 
 </div>
 
